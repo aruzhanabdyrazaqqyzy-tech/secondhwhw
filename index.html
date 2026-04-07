@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="bg-zinc-800">
+    <header class="bg-black h-full flex items-center justify-between pt-1 pb-1">
+     <div class="flex items-center gap-2 pl-5">
+        <button class="bg-red-700 w-9 h-8   rounded-md">📖</button>
+        <h1 class="font-light text-lg text-white"> <span class="font-bold text-lg">Cogni</span>Track</h1>
+     </div>
+     <div class="flex items-center gap-2 pr-3">
+        <button class="text-white bg-red-700 rounded-md text-xs w-25 h-8">+ Add Item</button>
+        <img class="w-12" src="icon_moon.png" alt="moon">
+    </div>
+    </header>
+
+    <div class="grid grid-cols-5 grid-rows-5 w-[1450px] h-[820px]">
+        <div class="c1 bg-black row-start-1 row-end-3 col-start-1 col-end-3 rounded-md m-5 p-5">
+            <div class="up flex items-start justify-between">
+                <h1 class="font-bold text-xl text-white">Hours Studied</h1>
+                <button class="bg-zinc-700 text-zinc-300 font-thin
+                text-sm w-26 h-8 rounded-md">Last 15 Days</button>
+            </div>
+            <div class=" pb-5 w-full mt-5">
+            <div class="down mt-5 flex gap-2 items-end pt-5 ">
+                <div class="bg-red-500 w-10 h-16 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-2 
+                rounded-md"></div>
+                <div class="bg-red-500 w-10 h-9 
+                rounded-md"></div>
+                <div class="bg-red-500 w-10 h-30 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-10 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-30 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-28 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-7 
+                rounded-md"></div>
+                <div class="bg-red-500 w-10 h-31 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-35 rounded-md"></div>
+                <div class="bg-red-500 w-10 h-15 rounded-md"></div>
+                <div class="bg-black w-10 h-12 
+                rounded-md"></div>
+                <div class="bg-red-500 w-10 h-9
+                 rounded-md"></div>
+            </div>
+            <span class="text-zinc-400 text-xs "><span class="pl-13">Mar 31  Apr 1  Apr 2 Apr 3  Apr 4 Apr 5 Apr 6 Apr 7 Apr 8 Apr 9</span> <span class="pl-13">Apr 11</span> </span>
+            </div>
+        </div>
+
+
+        <div class="bg-black row-start-1 row-end-2 col-start-3 col-end-4 rounded-md m-5 p-5">
+
+            <div class="line border-l-4 border-red-600 pl-3 ">
+
+              <div class="flex flex-col gap-1">
+                <h3 class="text-zinc-500 text-lg ">Total Hours Studied</h3>
+                <h1 class="text-white font-semibold text-2xl pt-3">57.4h</h1>
+              </div>
+            </div>
+        </div>
+
+        <div class="bg-black row-start-1 row-end-2 col-start-4 col-end-5 rounded-md m-5 p-5">
+            <div class="border-l-4 border-red-600 pl-3">
+                <div class="flex flex-col gap-1">
+                    <h3 class="text-zinc-500 text-lg ">Completion Rate</h3>
+                    <h1 class="text-white font-semibold text-2xl pt-3">54%</h1>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-black row-start-2 row-end-3
+        col-start-3 col-end-4 rounded-md m-5 p-5">
+            <div class="border-l-4 border-red-600 pl-3">
+                <div class="flex flex-col ">
+                    <h3 class="text-zinc-500 text-lg">Total Studies</h3>
+                    <h1 class="text-white font-semibold text-2xl 
+                    pt-3">13</h1>
+                </div>
+            </div>
+        </div>
+        <div class="bg-black row-start-2 row-end-3 col-start-4 col-end-5 rounded-md m-5 p-5 ">
+            <div class="border-l-4 border-red-500 pl-3">
+                <div class="flex flex-col">
+                    <h3 class="text-zinc-500 text-lg">Most Studied Category</h3>
+                    <h1 class="text-white font-semibold text-2xl pt-3">Programming</h1>
+                </div>
+            </div>
+        </div> 
+
+        <div class="fotter row-start-3 row-end-5 col-start-1 col-end-5 bg-black rounded-md ml-5 mr-15 p-5">
+        <div class="top flex items-start justify-between pb-10">
+            <div class="left-2">
+                <h1 class="font-bold text-white text-2xl">Study Sessions</h1>
+                <h3 class="text-zinc-500 font-light">5 Last Sessions</h3>
+          </div>
+            <div class="right-8">
+                <a class="font-semibold text-red-500 text-xl" href="#">See More</a>
+            </div>
+        </div>
+        <div class="bg-zinc-600 rounded-md flex items-center justify-between h-7">
+            <span class="font-light text-zinc-200 text-xs pl-3">ITEMS</span>
+            <span class="font-light text-zinc-200 text-xs ">CATEGORY</span>
+            <span class="font-light text-zinc-200 text-xs ">TIME STUDIED</span>
+            <span class="font-light text-zinc-200 text-xs pr-5">COMPLETED</span>
+        </div>
+         <div class="bg-zinc-900  flex items-center justify-between h-7">
+            <span class="font-light text-zinc-200 text-xs pl-3">React Fundamentals</span>
+            <button class="font-semibold text-blue-700 text-xs bg-blue-100 w-25 border-blue-700 outline-2 rounded-2xl ">Programming</button>
+            <span class="font-light text-zinc-200 text-xs ">134 Min</span>
+            <button class="font-semibold text-orange-700 text-xs bg-orange-200 w-25 border-orange-700 outline-2 rounded-md ">In Progress</button>
+        </div>
+         <div class="bg-zinc-700  flex items-center justify-between h-7">
+            <span class="font-light text-zinc-200 text-xs pl-3">Quantum Mechanics</span>
+            <button class="font-semibold text-purple-700 text-xs bg-purple-100 w-25 border-purple-700 outline-2 rounded-2xl ">Mathematics</button>
+            <span class="font-light text-zinc-200 text-xs ">225 Min</span>
+            <button class="font-semibold text-orange-700 text-xs bg-orange-200 w-25 border-orange-700 outline-2 rounded-md ">In Progress</button>
+        </div>
+         <div class="bg-zinc-900  flex items-center justify-between h-7">
+            <span class="font-light text-zinc-200 text-xs pl-3">Quantum Mechanics</span>
+             <button class="font-semibold text-purple-700 text-xs bg-purple-100 w-25 border-purple-700 outline-2 rounded-2xl ">Mathematics</button>
+            <span class="font-light text-zinc-200 text-xs ">25 Min</span>
+            <button class="font-semibold text-orange-700 text-xs bg-orange-200 w-25 border-orange-700 outline-2 rounded-md ">Not Completed</button>
+        </div>
+         <div class="bg-zinc-700  flex items-center justify-between h-7">
+            <span class="font-light text-zinc-200 text-xs pl-3">Liner Algebra</span>
+            <button class="font-semibold text-green-700 text-xs bg-green-100 w-25 border-green-700 outline-2 rounded-2xl ">Language</button>
+            <span class="font-light text-zinc-200 text-xs ">145 Min</span>
+            <button class="font-semibold text-green-700 text-xs bg-green-200 w-25 border-green-700 outline-2 rounded-md ">Completed</button>
+        </div>
+         <div class="bg-zinc-900  flex items-center justify-between h-7">
+            <span class="font-light text-zinc-200 text-xs pl-3">French Verbs</span>
+            <button class="font-semibold text-blue-700 text-xs bg-blue-100 w-25 border-blue-700 outline-2 rounded-2xl ">Programming</button>
+            <span class="font-light text-zinc-200 text-xs ">452 Min</span>
+            <button class="font-semibold text-green-700 text-xs bg-green-200 w-25 border-green-700 outline-2 rounded-md ">Completed</button>
+        </div>
+        
+    </div>
+    </div>
+    
+    
+</body>
+</html>
